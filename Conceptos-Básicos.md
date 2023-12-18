@@ -5,5 +5,3 @@ Los contenedores son entornos ligeros y portátiles que contienen todo lo necesa
 
 ### Imágenes:
 Las imágenes de Docker son plantillas de solo lectura que contienen el sistema operativo y las aplicaciones necesarias.
-
-## Arquitectura:
