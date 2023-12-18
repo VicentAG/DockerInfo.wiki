@@ -1,1 +1,0 @@
-*Docker ha revolucionado la forma en que se desarrollan y despliegan aplicaciones, proporcionando una solución eficiente y portátil para la gestión de entornos. Su continua evolución y amplia comunidad respaldan su posición como una herramienta fundamental en el mundo de la contenerización.*
