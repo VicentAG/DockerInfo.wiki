@@ -7,6 +7,26 @@
 - [Motor de Docker]()
 - [Aplicaciones y Casos de Uso]()
 - [Desafíos y Consideraciones]()
+# Wiki sobre Docker
+
+## Historia y Desarrollo:
+
+### Orígenes de Docker:
+Docker fue lanzado por Solomon Hykes en 2013. Su enfoque único y su interfaz intuitiva impulsaron su rápida adopción.
+
+### Evolución Continua:
+Docker ha experimentado actualizaciones y mejoras, introduciendo características como Docker Compose y Docker Swarm.
+
+## Conceptos Básicos:
+
+### Contenedores:
+Los contenedores son entornos ligeros y portátiles que contienen todo lo necesario para ejecutar una aplicación.
+
+### Imágenes:
+Las imágenes de Docker son plantillas de solo lectura que contienen el sistema operativo y las aplicaciones necesarias.
+
+## Arquitectura:
+
 ### Motor de Docker:
 El motor permite la creación y ejecución de contenedores, compatible con Linux, Windows y macOS.
 
